@@ -4,8 +4,9 @@ The named places and the cities of **Burundi** (BI), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 3,072 places in 1 part(s) of this repository
+- 7,859 places in 1 part(s) of this repository
 - 1,718 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 23 transport stops and 1 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -53,7 +54,7 @@ The cities and towns this repository names — **17 cities**, **115 towns** and 
 | Buraza | town | -3.7479 | 29.9039 |
 | Busiga | town | -2.8794 | 29.7384 |
 | Busoni | town | -2.5262 | 30.2171 |
-| Busoni | town | -2.5256 | 30.2177 |
+| Busoni | town | -2.5259 | 30.2177 |
 | Butaganzwa | town | -3.5684 | 30.1380 |
 | Butaganzwa | town | -3.0839 | 29.7286 |
 | Butezi | town | -3.3937 | 30.1549 |
